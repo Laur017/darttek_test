@@ -1,0 +1,96 @@
+.app {
+  display: flex;
+  height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.sidebar {
+  width: 25rem;
+  border-right: 1px solid #e6e6e6;
+  padding: 12px;
+  box-sizing: border-box;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.main {
+  flex: 1;
+  padding: 18px;
+  overflow: auto;
+}
+
+.card, .businessCard {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #222;
+  position: relative;
+
+  &:hover {
+    background: #f5f5f5;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111;
+  }
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #b00;
+
+  &:hover {
+    color: #e00;
+  }
+}
+
+.card-personal { background: #fff; color: black; }
+.card-corporate { background: #f5fbff; border-color: #b6d4ff; }
+.card-third-party { background: #fff7f0; border-color: #ffd7b6; }
+
+.formWrap {
+  max-width: 720px;
+
+  label {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+.formActions {
+  margin-top: 12px;
+}
+
+.error {
+  color: #c00;
+  font-size: 13px;
+  margin-top: 4px;
+}

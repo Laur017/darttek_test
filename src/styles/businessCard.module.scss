@@ -1,0 +1,73 @@
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  cursor: default;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #f9f9f9;
+  }
+}
+
+.name {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #222;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+
+  button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 2px 4px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: #eee;
+    }
+  }
+}
+
+.editBtn {
+  color: #0077cc;
+
+  &:hover {
+    color: #005fa3;
+  }
+}
+
+.deleteBtn {
+  color: #cc0000;
+
+  &:hover {
+    color: #a30000;
+  }
+}
+
+.personal {
+  border-left: 4px solid #28a745;
+}
+
+.corporate {
+  border-left: 4px solid #007bff;
+}
+
+.third-party {
+  border-left: 4px solid #ffc107;
+}

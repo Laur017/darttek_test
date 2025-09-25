@@ -1,0 +1,30 @@
+.details {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 500px;
+
+  h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    color: #222;
+  }
+
+  p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+    color: #333;
+
+    strong {
+      color: #111;
+    }
+  }
+}
+
+.empty {
+  font-size: 1rem;
+  color: #777;
+  padding: 20px;
+}
